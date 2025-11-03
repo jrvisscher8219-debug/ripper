@@ -1,0 +1,11 @@
+services:
+  app:
+    build: .
+    container_name: publitasdownloader-frontend
+    ports:
+      - "2004:3000"
+    volumes:
+      - ./outputs:/app/outputs
+    environment:
+      NODE_ENV: production
+    dns: 192.168.1.141
